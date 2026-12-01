@@ -1,0 +1,38 @@
+{
+  "name": "فرسان KG1 - رحلة العباقرة",
+  "short_name": "فرسان KG1",
+  "description": "لعبة تعليمية تفاعلية لأطفال KG1",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#7c3aed",
+  "theme_color": "#7c3aed",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

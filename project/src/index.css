@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  body {
+    font-family: 'Tajawal', system-ui, sans-serif;
+    overscroll-behavior: none;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+  }
+  [dir="rtl"] { text-align: right; }
+  button { font-family: inherit; }
+}
+
+@layer components {
+  .btn-3d {
+    @apply relative font-display font-extrabold text-white rounded-3xl shadow-lg transition-all duration-150 active:translate-y-1 active:shadow-md;
+  }
+  .btn-3d::after {
+    content: '';
+    @apply absolute inset-x-0 -bottom-2 h-3 rounded-3xl bg-black/20;
+  }
+  .btn-3d:active::after { @apply h-1; }
+  .card-soft {
+    @apply bg-white/90 backdrop-blur rounded-3xl shadow-xl;
+  }
+  .game-tile {
+    @apply rounded-3xl shadow-lg transition-all duration-200 active:scale-95 cursor-pointer select-none;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  .tex-shadow { text-shadow: 0 3px 0 rgba(0,0,0,0.18); }
+  .tex-shadow-lg { text-shadow: 0 5px 0 rgba(0,0,0,0.22); }
+}
